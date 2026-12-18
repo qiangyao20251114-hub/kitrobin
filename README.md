@@ -13,6 +13,26 @@ This repository contains the public user guide for KitRobin. Use the viewer to f
 3. Select **Voice notes**. The remaining match is James’s message at 10:17. Play it to check the last word against the transcript.
 4. Open the [finished example](https://kitrobin.com/example/voice-pack.html). Download the sample HTML, disconnect and open the downloaded file in a compatible browser to try offline playback.
 
+## Three free ways to work with an export
+
+Each tool runs in your browser. Select **Try a sample** to check the result with fictional data before opening your own export.
+
+### Save the original voice notes in order
+
+1. Export a single WhatsApp chat with media and keep the ZIP intact.
+2. Open the [voice note extractor](https://kitrobin.com/extract-whatsapp-voice-notes.html). Choose the ZIP and check the date order if prompted.
+3. Select **Download audio ZIP**. Sort by filename to follow the conversation. The sample produces `00002_2026-05-12_10-17.opus`. The first five digits are the message number.
+
+Each matched recording is saved once in its original format. Missing files and duplicate filenames are skipped. The ZIP excludes the chat text, but voices can still identify people.
+
+### Count messages by sender
+
+Open the [WhatsApp chat analyzer](https://kitrobin.com/whatsapp-chat-analyzer.html) with a TXT or ZIP. Compare the number of messages, distinct sender labels and active days. The sample has four messages from three senders. The Audio column counts references in the text, including recordings that may be absent from the ZIP.
+
+### Filter messages in Excel
+
+Open the [WhatsApp to Excel converter](https://kitrobin.com/whatsapp-chat-to-excel.html), check the first rows and select **Download Excel workbook**. In the sample, filter **Media status** to `matched` to find James’s 10:17 recording. The workbook lists filenames and keeps messages as text. It does not embed audio.
+
 ## Choose the right export
 
 | What you have | What you can do |
